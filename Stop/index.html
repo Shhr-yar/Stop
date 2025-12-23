@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- The title shown in the browser tab -->
+ <title>Stop! Precision Game</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ================= HOME SCREEN ================= -->
+<!-- This screen is shown when the game first loads -->
+<div id="home">
+ <h1>STOP!</h1>
+ <p>Press Space or Click Stop when the bar is in the green zone.</p>
+
+<!-- Start button that calls the startGame() function -->
+ <button onclick="startGame()">Start Game</button>
+</div>
+
+<!-- ================= GAME SCREEN ================= -->
+<!-- This screen contains the actual gameplay -->
+<!-- It starts hidden and becomes visible when the game starts -->
+<div id="game" class="hidden">
+ <h2 id="levelText">Level 1</h2>
+ <div id="track">
+ <div id="target"></div>
+ <div id="slider"></div>
+ </div>
+ <button onclick="stopSlider()">STOP</button>
+</div>
+
+<!-- ================= RESULT SCREEN ================= -->
+<!-- This screen shows win or loss -->
+<div id="result" class="hidden">
+ <h2 id="resultText"></h2>
+ <button onclick="goHome()">Home</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
